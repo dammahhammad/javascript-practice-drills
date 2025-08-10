@@ -1,0 +1,23 @@
+.main{
+    display: grid;
+    /* grid-template-columns: 3fr 3fr 3fr;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border: 5px solid red;
+    padding: 20px; */
+}
+
+.name{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    border: 10px solid black;
+
+}
+
+.content{
+    display: flex;
+    gap: 10px;
+}
